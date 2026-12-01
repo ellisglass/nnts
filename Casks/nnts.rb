@@ -1,6 +1,6 @@
 cask "nnts" do
-  version "1.0"
-  sha256 "6b114fb488633f7b877fc12c04403fc5b8a9ce3b5d05790c90b03e4036412af3"
+  version "1.1.0"
+  sha256 "463cbe1342c95d9822481b7edf80b05743b2340660fc1ecc279a3f5a5639a5d7"
 
   url "https://github.com/ellisglass/nnts/releases/download/v#{version}/NNTS.dmg"
   name "NNTS"

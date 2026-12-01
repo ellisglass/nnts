@@ -1,6 +1,6 @@
 # NNTS
 
-[![Version](https://img.shields.io/badge/version-1.0-4ADE80.svg?style=flat-square)](https://github.com/ellisglass/nnts/releases/latest)
+[![Version](https://img.shields.io/badge/version-1.1.0-4ADE80.svg?style=flat-square)](https://github.com/ellisglass/nnts/releases/latest)
 [![macOS 14+](https://img.shields.io/badge/macOS-14.0%2B-16181C.svg?style=flat-square)](https://ellisglass.github.io/nnts/)
 [![License](https://img.shields.io/badge/License-Proprietary-B066FF.svg?style=flat-square)](LICENSE)
 
@@ -20,12 +20,12 @@ xattr -cr /Applications/NNTS.app
 
 Or download **[NNTS.dmg](https://github.com/ellisglass/nnts/releases/latest/download/NNTS.dmg)** and drag `NNTS.app` into **Applications**.
 
-> **First Launch (Gatekeeper Notice):** NNTS v1.0 ships locally signed without paid Apple Developer notarization. On first launch, either **right-click `NNTS.app` -> Open** in Applications, or run `xattr -cr /Applications/NNTS.app` once in Terminal.
+> **First Launch (Gatekeeper Notice):** NNTS v1.1.0 ships locally signed without paid Apple Developer notarization. On first launch, either **right-click `NNTS.app` -> Open** in Applications, or run `xattr -cr /Applications/NNTS.app` once in Terminal.
 
 ---
 
 <p align="center">
-  <img src="docs/site/assets/images/nnts_bento_grid.png" alt="NNTS v1.0 Browser Profiles, First-Letter Apps, and Copy-on-Select HUD" width="100%">
+  <img src="docs/site/assets/images/nnts_bento_grid.png" alt="NNTS v1.1.0 Browser Profiles, First-Letter Apps, and Copy-on-Select HUD" width="100%">
 </p>
 
 ## Shortcuts & Channels
